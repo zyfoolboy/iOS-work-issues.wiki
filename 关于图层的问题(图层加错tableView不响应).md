@@ -1,0 +1,1 @@
+最近在做一个app时有这样一个需求，点击textField弹出一个可以选择的列表，然后我再xib中设置好布局之后，点击textField时tableView可以正常显示，但是选择的时候不能响应点击事件，点击tableView后tableView下面的Button却响应了点击事件，
