@@ -1,3 +1,3 @@
-今天一个项目要做分享的功能，我选择了友盟来集成环境，我先试了手动添加框架，基本没什么问题，然后我的这个项目是cocoapod集成第三方框架，我从SVN上把项目copy下来后，运行了一下出了个错误<br\>      Library not found for -lAPOpenSdk<br\>暂时不知道什么原因，因为友盟的环境是别人集成的，我就把友盟卸载，重新安装一下，之后这个问题没有了，不过又出来了一个错误，<br\>    object file (Pods/UmengSocial/Umeng_SDK_Social_iOS_ARM64_5.0/UMSocial_Sdk_Extra_Frameworks/AlipayShare/libAPOpenSdk.a(APOpenAPIObject.o)) was built for newer iOS version (8.1) than being linked (7.1)<br\>找了一些方法后这种办法解决了问题
+今天一个项目要做分享的功能，我选择了友盟来集成环境，我先试了手动添加框架，基本没什么问题，然后我的这个项目是cocoapod集成第三方框架，我从SVN上把项目copy下来后，运行了一下出了个错误<br\>      Library not found for -lAPOpenSdk<br\>暂时不知道什么原因，因为友盟的环境是别人集成的，我就把友盟卸载，重新安装一下，之后这个问题没有了，不过又出来了一个错误，<br\>    object file (Pods/UmengSocial/Umeng_SDK_Social_iOS_ARM64_5.0/UMSocial_Sdk_Extra_Frameworks/AlipayShare/libAPOpenSdk.a(APOpenAPIObject.o)) was built for newer iOS version (8.1) than being linked (7.1)<br\>找了一些方法后这种办法解决了问题<br\>  
 1.找到TARGETS下的Build Settings；<br\>
 2.搜索Bitcode,设置为NO；<br\>
