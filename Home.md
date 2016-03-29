@@ -4,4 +4,4 @@
 
 2.[关于图层的问题(图层加错tableView不响应)](https://github.com/zyfoolboy/problems-of-work/wiki/%E5%85%B3%E4%BA%8E%E5%9B%BE%E5%B1%82%E7%9A%84%E9%97%AE%E9%A2%98(%E5%9B%BE%E5%B1%82%E5%8A%A0%E9%94%99tableView%E4%B8%8D%E5%93%8D%E5%BA%94))
 
-3.[](https://github.com/zyfoolboy/problems-of-work/wiki/%E5%85%B3%E4%BA%8E%E7%94%A8cocoapods%E9%9B%86%E6%88%90%E5%8F%8B%E7%9B%9FSDK%E8%BF%9B%E8%A1%8C%E7%A4%BE%E4%BC%9A%E5%8C%96%E5%88%86%E4%BA%AB%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
+3.[关于用cocoapods集成友盟SDK进行社会化分享的一些问题](https://github.com/zyfoolboy/problems-of-work/wiki/%E5%85%B3%E4%BA%8E%E7%94%A8cocoapods%E9%9B%86%E6%88%90%E5%8F%8B%E7%9B%9FSDK%E8%BF%9B%E8%A1%8C%E7%A4%BE%E4%BC%9A%E5%8C%96%E5%88%86%E4%BA%AB%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
