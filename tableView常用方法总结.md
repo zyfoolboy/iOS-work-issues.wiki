@@ -31,7 +31,7 @@ if ([_leftTableView respondsToSelector:@selector(setLayoutMargins:)]) {
         }
 ```
 
-然后再在tableView的delegate方法这样写
+然后再在tableView的delegate方法中这样写
 ```
 - (void)tableView:(UITableView *)tableView willDisplayCell:(UITableViewCell *)cell forRowAtIndexPath:(NSIndexPath *)indexPath {
     if ([cell respondsToSelector:@selector(setSeparatorInset:)]) {
