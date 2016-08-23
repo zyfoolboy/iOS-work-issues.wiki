@@ -17,7 +17,7 @@
 href="css/min/home.min.css"
 src="images/qq.gif"
 ```
-全部替换为这种样式
+全部替换为这种样式，不用写路径了
 ```
 href="min.css"
 src="qq.gif"
