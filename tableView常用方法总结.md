@@ -42,3 +42,6 @@ if ([_leftTableView respondsToSelector:@selector(setLayoutMargins:)]) {
     }
 }
 ```
+---
+###4.取消 cell 的选中状态背景色
+在初始化 cell 后设置 `cell.selectionStyle = UITableViewCellSelectionStyleNone;` 选中状态就没颜色了。
