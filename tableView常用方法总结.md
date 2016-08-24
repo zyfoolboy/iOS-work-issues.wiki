@@ -10,7 +10,7 @@
 `- (void)tableView:(UITableView *)tableView didDeselectRowAtIndexPath:(NSIndexPath *)indexPath`
 
 里面改变为非选中状态cell的界面
-
+***
 ###2.设置tableview默认选中某一行
 
 ```
@@ -18,7 +18,7 @@
 [self tableView:self.tableView didSelectRowAtIndexPath:[NSIndexPath indexPathForItem:0 inSection:0]];
 ```
 第一行代码使tableView的第一行的选中背景显示出来但是没有1中的第一句代码的效果(第二句代码可以加上这种效果)
-
+***
 ###3.设置cell的分割线左边顶到tableview最左边
 初始化tableview的时候先写上这些代码
 
