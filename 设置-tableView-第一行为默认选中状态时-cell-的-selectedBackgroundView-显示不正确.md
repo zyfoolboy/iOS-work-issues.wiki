@@ -58,5 +58,6 @@ self.cellSelectedBackGroundView 初始化代码如下:
 [self.leftTableView reloadData];
 [self.leftTableView selectRowAtIndexPath:[NSIndexPath indexPathForRow:0 inSection:0] animated:YES scrollPosition:UITableViewScrollPositionNone];
 ```
-之间加一句代码:
-`[self.leftTableView cellForRowAtIndexPath:[NSIndexPath indexPathForItem:0 inSection:0]];`
+之间加一句代码:<br/>
+`[self.leftTableView cellForRowAtIndexPath:[NSIndexPath indexPathForItem:0 inSection:0]];`<br/>
+
