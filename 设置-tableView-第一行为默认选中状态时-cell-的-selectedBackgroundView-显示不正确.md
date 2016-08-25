@@ -53,3 +53,9 @@ self.cellSelectedBackGroundView 初始化代码如下:
 <p align="center"><img src="https://github.com/zyfoolboy/problems-of-work/blob/master/images/Screen%20Shot%202016-08-25%20at%20%E4%B8%8B%E5%8D%885.08.30.png"></p>
 再点击别的 cell 却可以正常显示
 <p align="center"><img src="https://github.com/zyfoolboy/problems-of-work/blob/master/images/Screen%20Shot%202016-08-25%20at%20%E4%B8%8B%E5%8D%885.08.59.png"></p>
+最后试了各种方法终于达到预期效果了，解决办法是在 
+```
+[self.leftTableView reloadData];
+[self.leftTableView selectRowAtIndexPath:[NSIndexPath indexPathForRow:0 inSection:0] animated:YES scrollPosition:UITableViewScrollPositionNone];
+```
+之间加一句代码:`[self.leftTableView cellForRowAtIndexPath:[NSIndexPath indexPathForItem:0 inSection:0]];`
