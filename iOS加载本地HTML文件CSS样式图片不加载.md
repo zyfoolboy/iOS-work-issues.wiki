@@ -20,13 +20,9 @@ src="qq.gif"
 
 ```
 NSString *path = [[NSBundle mainBundle] pathForResource:@"index" ofType:@"html"];
-
 NSString *htmlString = [NSString stringWithContentsOfFile:path encoding:NSUTF8StringEncoding error:nil];
-
 NSString *basePath = [[NSBundle mainBundle] bundlePath];
-
 NSURL *baseURL = [NSURL fileURLWithPath:basePath];
-
 [self.webView loadHTMLString:htmlString baseURL:baseURL]；
 ```
 
