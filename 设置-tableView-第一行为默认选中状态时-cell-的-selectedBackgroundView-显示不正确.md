@@ -60,4 +60,6 @@ self.cellSelectedBackGroundView 初始化代码如下:
 ```
 之间加一句代码:<br/>
 `[self.leftTableView cellForRowAtIndexPath:[NSIndexPath indexPathForItem:0 inSection:0]];`<br/>
+####下面来分析一下原因：
+
 
