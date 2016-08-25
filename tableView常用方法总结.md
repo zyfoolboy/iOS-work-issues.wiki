@@ -45,3 +45,11 @@ if ([_leftTableView respondsToSelector:@selector(setLayoutMargins:)]) {
 ---
 ###4.取消 cell 的选中状态背景色
 在初始化 cell 后设置 `cell.selectionStyle = UITableViewCellSelectionStyleNone;` 选中状态就没颜色了。
+---
+###5.Grouped 样式的 TableView 的 SectionHeader 和 SectionFodder 高度
+Grouped 样式的 TableView 的 SectionHeader 和 SectionFodder 高度默认都是20，如果不想要这个高度，在 TableView 的代理方法
+```
+- (CGFloat)tableView:(UITableView *)tableView heightForHeaderInSection:(NSInteger)section
+- (CGFloat)tableView:(UITableView *)tableView heightForFooterInSection:(NSInteger)section
+```
+中返回0是没用的，还是会有默认高度，应该返回一个很小的值，比如0.001。
