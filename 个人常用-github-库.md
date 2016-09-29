@@ -13,5 +13,7 @@
 ###键盘管理
 
 [IQKeyboardManager ](https://github.com/hackiftekhar/IQKeyboardManager)
+###检测 IPS 
+[KMCGeigerCounter ](https://github.com/kconner/KMCGeigerCounter)实时监测屏幕 IPS 卡顿状况
 ##Swift
 
