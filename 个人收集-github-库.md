@@ -10,5 +10,8 @@
 [LFLiveKit ](https://github.com/LaiFengiOS/LFLiveKit)采集推流端
 
 [ijkplayer ](https://github.com/Bilibili/ijkplayer)拉流播放端
+###键盘管理
+
+[IQKeyboardManager ](https://github.com/hackiftekhar/IQKeyboardManager)
 ##Swift
 
