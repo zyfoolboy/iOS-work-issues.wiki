@@ -5,10 +5,10 @@
 [YTKNetwork](https://github.com/yuantiku/YTKNetwork)
 
 ###直播
-[AnyRTC](https://github.com/AnyRTC/RTMPCHybridEngine-IOS)
+[AnyRTC ](https://github.com/AnyRTC/RTMPCHybridEngine-IOS)连麦互动直播方案
 
-[LFLiveKit](https://github.com/LaiFengiOS/LFLiveKit)
+[LFLiveKit ](https://github.com/LaiFengiOS/LFLiveKit)采集推流端
 
-[ijkplayer](https://github.com/Bilibili/ijkplayer)
+[ijkplayer ](https://github.com/Bilibili/ijkplayer)拉流播放端
 ##Swift
 
