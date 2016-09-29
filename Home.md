@@ -23,3 +23,5 @@
 11.[在 iOS 中使用 MQTT 协议](https://github.com/zyfoolboy/MQTTDemo/blob/master/README.md)
 
 12.[给 AFNetworking 请求头添加 Authorization](https://github.com/zyfoolboy/problems-of-work/wiki/%E7%BB%99-AFNetworking-%E8%AF%B7%E6%B1%82%E5%A4%B4%E6%B7%BB%E5%8A%A0-Authorization)
+
+13[个人常用 github 库](https://github.com/zyfoolboy/problems-of-work/wiki/%E4%B8%AA%E4%BA%BA%E6%94%B6%E9%9B%86-github-%E5%BA%93)
