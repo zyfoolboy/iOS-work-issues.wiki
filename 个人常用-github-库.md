@@ -15,5 +15,13 @@
 [IQKeyboardManager ](https://github.com/hackiftekhar/IQKeyboardManager)
 ###检测 IPS 
 [KMCGeigerCounter ](https://github.com/kconner/KMCGeigerCounter)实时监测屏幕 IPS 卡顿状况
+###FRP
+[ReactiveCocoa ](https://github.com/ReactiveCocoa/ReactiveCocoa) 函数式编程
+###安全
+[SAMKeychain ](https://github.com/soffes/SAMKeychain)存储密码
+
+###经验 学习
+[study](https://github.com/ming1016/study)
+
 ##Swift
 
