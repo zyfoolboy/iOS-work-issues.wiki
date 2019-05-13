@@ -12,7 +12,7 @@
 
 把推送证书导出的私钥(.p12)文件转化为.pem文件：
 
-`openssl pkcs12 -nocerts -out 需要的证书2.pem -in 推送证书私钥.p12	`
+`openssl pkcs12 -nocerts -out 需要的证书2.pem -in 从钥匙库导出的根证书私钥.p12	`
 
 对生成的这两个pem文件再生成一个pem文件，来把证书和私钥整合到一个文件里：
 
