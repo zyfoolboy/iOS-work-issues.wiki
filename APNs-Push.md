@@ -19,3 +19,11 @@
 `cat 需要的证书1.pem 需要的证书2.pem >push.pem`
 
 生成的 push.pem 就是需要的证书了。
+
+[PHP 代码](https://github.com/zyfoolboy/iOS-work-issues/blob/master/APNs/push.php)
+
+运行
+
+`php push.php`
+
+即可。
